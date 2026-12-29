@@ -1,6 +1,19 @@
 # POS Potlam
 
-A touch-friendly restaurant POS prototype for Dimitri’s Diner. Open index.html in a current browser. The HTML contains the complete application, CSS, JavaScript, menu snapshot, address ranges, fonts and icons. No build or package installation is required.
+A touch-friendly restaurant POS prototype for Dimitri’s Diner. Clone the repository or extract the complete ZIP, then open `index.html` in a current browser. Keep the folders next to the HTML file. No build or package installation is required.
+
+## Project layout
+
+- `index.html` contains the page structure and loads styles, data and scripts.
+- `css/styles.css` contains the layout, components, typography and responsive rules.
+- `js/` separates authentication, navigation, menu, cart, orders, checkout, address lookup, payments and feedback. Shared state and helpers live in `core.js`. The last script, `app.js`, initializes the interface.
+- `data/` contains the menu snapshot, offline address ranges and card logo map.
+- `assets/` contains category photographs, card logos and Inter fonts.
+- `licenses/` contains notices for bundled third-party assets.
+
+The scripts use the load order in `index.html` so local file access works without a server. Keep menu IDs, modifier keys and array positions stable when editing the catalog because saved orders use them. Browser data can differ between the original standalone file and this workspace.
+
+Run `node --test` with Node.js 22 or newer to check scripts, asset references and menu structure. Node.js is only needed for these development checks.
 
 ## Try the demo
 
@@ -23,4 +36,4 @@ See [Questions.md](Questions.md) for working assumptions and the backlog.
 - [Dimitri’s Diner](https://www.dimitrisdiner.com/) for menu details and category photos
 - [Photon](https://photon.komoot.io/) and [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) for address suggestions
 - [US Census TIGER/Line](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html) for local street ranges
-- Inter, Lucide and payment-icons, with license notices embedded in index.html
+- Inter, Lucide and payment-icons, with notices in [licenses](licenses/)
