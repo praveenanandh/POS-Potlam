@@ -247,8 +247,7 @@ function updateRequirements() {
           : "Choose up to one"
         : min === max
           ? "Choose " + max
-          : "Choose up to " + max) +
-      (n ? " · " + n + " selected" : "");
+          : "Choose up to " + max);
   }
   $("missing").hidden = !missing;
   $("missing").innerHTML =
